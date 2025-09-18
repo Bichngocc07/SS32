@@ -1,0 +1,19 @@
+{
+  "name": "ss32",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "json-server --watch db.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.0",
+    "json-server": "^0.17.4",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.9.1"
+  }
+}
